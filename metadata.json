@@ -1,0 +1,6 @@
+{
+  "name": "Trình sửa ảnh hoàn chỉnh",
+  "description": "Một ứng dụng web để thay đổi kích thước hình ảnh một cách dễ dàng trong khi vẫn giữ được chất lượng tốt nhất có thể. Tải ảnh lên, đặt kích thước mong muốn và tải xuống kết quả của bạn.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
